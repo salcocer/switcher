@@ -57,37 +57,25 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
 <main class="wrap">
   <header>
     <h1>Privacy Policy</h1>
-    <p class="date">Effective November 25, 2026</p>
+    <p class="date">Effective December 2, 2026</p>
   </header>
 
   <div class="summary">
-    <p>Switcher doesn't collect data about how you use your Mac. Nothing about your windows ever leaves your Mac. The only thing it sends over the internet is what's needed to check your license.</p>
+    <p>Switcher doesn't collect any data. Nothing about your windows ever leaves your Mac, and Switcher sends nothing over the internet.</p>
   </div>
 
-  <p>Switcher is a window switcher and window snapper for macOS made by Alejandro Alcocer (“we”, “us”). This policy covers the Switcher app and this website.</p>
+  <p>Switcher is a free window switcher and window snapper for macOS made by Alejandro Alcocer (“we”, “us”). This policy covers the Switcher app and this website.</p>
 
   <h2>What stays on your Mac</h2>
   <ul>
     <li><b>Windows.</b> To show the switcher, Switcher reads the titles, positions and apps of your open windows, and, if you allow Screen Recording, takes small pictures of their contents. Thumbnails are kept in memory while Switcher runs. None of this is saved to disk or sent anywhere.</li>
     <li><b>Keyboard.</b> Switcher watches for its own shortcuts (like ⌥Tab and ⌃⌥ with the arrow keys) and the keys you press while the switcher is open. It doesn't record or keep anything you type.</li>
     <li><b>Settings</b> are stored in Switcher's preferences on your Mac.</li>
-    <li><b>Your trial start date and license key</b> are stored in your Mac's Keychain.</li>
   </ul>
 
-  <h2>What Switcher sends, and to whom</h2>
-  <p class="muted">This section is about the version downloaded from this website. The Mac App Store edition sends nothing; see the next section.</p>
-  <h3>License checks: Lemon Squeezy</h3>
-  <p>When you activate a license, and about once a day after that, Switcher sends your license key, an activation ID and your Mac's model identifier (for example “Mac14,2”, never your computer's name) to the license service of Lemon Squeezy, our payment provider. Lemon Squeezy answers whether the license is active and with the email address on the subscription, which Switcher shows in Settings → License.</p>
-  <h3>Store settings: GitHub</h3>
-  <p>About once a day, Switcher downloads a small settings file (<code>license.json</code>, with the checkout link and price) from this website, which is hosted by GitHub.</p>
-  <h3>Nothing else</h3>
-  <p>No analytics, crash reports, advertising or tracking, and we never sell or share data about you. Like any internet request, the requests above reveal your IP address to Lemon Squeezy and GitHub, who handle it under their own privacy policies. Links in the app (Subscribe, Manage Subscription, this website) open in your web browser.</p>
-
-  <h2>If you got Switcher from the Mac App Store</h2>
-  <p>The Mac App Store edition doesn't contact Lemon Squeezy or this website, and sends nothing at all. Your subscription is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>; we only see the sales and subscription reports Apple gives developers, which don't identify you. Everything under “What stays on your Mac” applies the same way, except that this edition keeps no trial date or license key.</p>
-
-  <h2>Purchases</h2>
-  <p>Lemon Squeezy is the merchant of record for Switcher: it runs the checkout, takes payment, handles sales tax and sends receipts, under the <a href="https://www.lemonsqueezy.com/privacy">Lemon Squeezy privacy policy</a>. We receive what we need to provide and support your subscription: your name, email address, billing country and order and subscription details. We never receive your full card details.</p>
+  <h2>What Switcher sends</h2>
+  <p>Nothing. Switcher has no accounts, licenses, analytics, crash reports, advertising or tracking, and we never sell or share data about you. Links in the app (this website and this policy) open in your web browser.</p>
+  <p class="muted">Versions before 1.3 had a free trial: they kept its start date in your Mac's Keychain and downloaded a small settings file (<code>license.json</code>) from this website about once a day. Switcher 1.3 and later don't.</p>
 
   <h2>This website</h2>
   <p>This site is a set of static pages hosted on GitHub Pages, with downloads from GitHub Releases. It uses no cookies, analytics or trackers. GitHub may collect technical information such as IP addresses, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
@@ -102,11 +90,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   <h2>Opening at login</h2>
   <p>Switcher only opens when you log in if you choose that, on first launch or later in Settings → General.</p>
 
-  <h2>Keeping and deleting your data</h2>
-  <ul>
-    <li><b>On your Mac:</b> to remove everything, first deactivate your license (Settings → License → Deactivate This Mac), then delete Switcher, its preferences file <code>~/Library/Preferences/com.csaav.Switcher.plist</code>, and the items named <code>com.csaav.Switcher</code> in Keychain Access.</li>
-    <li><b>Subscription data</b> is kept by Lemon Squeezy and us for as long as needed to provide your subscription and as required for tax and accounting. You can ask us for a copy or to delete it at any time.</li>
-  </ul>
+  <h2>Removing Switcher</h2>
+  <p>Delete Switcher and its preferences file <code>~/Library/Preferences/com.csaav.Switcher.plist</code>. If you used a version before 1.3, also delete the items named <code>com.csaav.Switcher</code> in Keychain Access.</p>
 
   <h2>Children</h2>
   <p>Switcher isn't directed at children under 13, and we don't knowingly collect their information.</p>
@@ -115,13 +100,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   <p>If this policy changes, we'll update this page and the date at the top.</p>
 
   <h2>Contact</h2>
-  <p>For questions or requests about your data, reply to your Lemon Squeezy receipt email, or open an issue at <a href="https://github.com/salcocer/switcher/issues">github.com/salcocer/switcher/issues</a>. Issues are public, so please don't post personal details there.</p>
+  <p>For questions, open an issue at <a href="https://github.com/salcocer/switcher/issues">github.com/salcocer/switcher/issues</a>. Issues are public, so please don't post personal details there.</p>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Alejandro Alcocer. Not affiliated with Apple Inc.</span>
-    <span><a href="./">Switcher</a> · <a href="./#pricing">Pricing</a></span>
+    <span><a href="./">Switcher</a> · <a href="./#download">Download</a></span>
   </div>
 </footer>
 </body>

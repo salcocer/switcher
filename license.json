@@ -1,7 +1,7 @@
 {
-  "checkoutURL": "",
-  "manageURL": "https://app.lemonsqueezy.com/my-orders",
+  "checkoutURL": "https://salcocer.github.io/switcher/#download",
+  "manageURL": "https://salcocer.github.io/switcher/#download",
   "storeID": 0,
   "productIDs": [],
-  "price": "$2.95 a month"
+  "price": "free"
 }
